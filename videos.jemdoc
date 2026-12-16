@@ -2,43 +2,26 @@
 =Multimedia Material
 \n
 
-{{<link rel="icon" href="photos/favicon.ico" type="image/x-icon" />}}
+{{<link rel="icon" href="photos/favicon.png" type="image/png" /><link rel="alternate icon" href="photos/favicon.ico" type="image/x-icon" />}}
 
 
 [https://www.youtube.com/channel/UCh9287CkK55myZkEpiwvurw IDRA - UNITN Interdep. Institute of Robotics Youtube Channel] \n
 [https://www.youtube.com/channel/UC_E1M5LR81gHupm-dWYGfgA Reliable Robot Control Lab Youtube Channel] \n
 [https://www.youtube.com/%40ctu-mrs Multi-robot System Group at FEE-CTU in Prague]
 
-=== Perception-Aware Multi-UAV Implicit Coordination in the Wild
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/FXE9qVKgWCk" title="Perception-Aware Multi-UAV Implicit Coordination in the Wild" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>}} \n
-=== Distributed Lloyd-based Algorithm for Uncertainty-Aware Multi-Robot Under-Canopy Flocking
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/yHyvrk9WCE8" title="Distributed Lloyd-based algorithm for uncertainty-aware multi-robot under-canopy flocking" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>}} \n
-
-=== Aerial Robots for Persistent Monitoring and Target Detection: Deployment and Assessment in The Field
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/ypPlVoO01U0" title="Aerial Robots Persistent Monitoring and Target Detection" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>}}\n
-
-=== Distributed Attack-Resilient Platooning Against False Data Injection
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/M0ukDXu6Mk0?si=20ijPuGsScf_bwA9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>}}\n
-
-=== Rule-Based Lloyd Algorithm for Multi-Robot Motion Planning and Control with Safety and Convergence Guarantees
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/uVN8REBzhng" title="Rule-Based Lloyd Algorithm for Multi-Robot Motion Planning and Control" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>}} \n
-# {{<iframe width="560" height="315" src="https://www.youtube.com/embed/ZCm-KYHxNG4" title="Rule-Based Lloyd Algorithm for Multi-Robot Motion Planning and Control" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>}} \n
-
-=== Time-inverted Kuramoto model Meets Lissajous Curves: Multi-Robot Persistent monitoring and Target Detection
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/pMJR5q4jNSs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>}} \n
-
-=== Multi-Agent Navigation in Human-Shared Environments: a Safe and Socially-aware Approach
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/bpX4C0k5aZY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>}} \n
-
-=== Graph Connectivity Control of a Mobile Robot Network with Mixed Dynamic Multi-Tasks
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/JsEI5KVG1qI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>}} \n
-
-=== Socially-Aware Reactive Obstacle Avoidance Strategy Based on Limit Cycle \n
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/_ZpZAXrJ8HE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>}} \n
-
-=== Lloyd-based Approach for Robots Navigation in Human-shared environments
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/kl17vSAdG3g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>}} \n
-
-=== Time-Inverted Kuramoto Dynamics for k-Clustered Circle Coverage
-{{<iframe width="560" height="315" src="https://www.youtube.com/embed/AQxW9aP8ugo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>}} \n
-
+~~~
+{}{raw}
+<div class="video-grid">
+<a class="video-card" href="https://www.youtube.com/watch?v=FXE9qVKgWCk" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/FXE9qVKgWCk/hqdefault.jpg" alt="Perception-Aware Multi-UAV Implicit Coordination in the Wild" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Perception-Aware Multi-UAV Implicit Coordination in the Wild</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=yHyvrk9WCE8" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/yHyvrk9WCE8/hqdefault.jpg" alt="Distributed Lloyd-based Algorithm for Uncertainty-Aware Multi-Robot Under-Canopy Flocking" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Distributed Lloyd-based Algorithm for Uncertainty-Aware Multi-Robot Under-Canopy Flocking</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=ypPlVoO01U0" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/ypPlVoO01U0/hqdefault.jpg" alt="Aerial Robots for Persistent Monitoring and Target Detection: Deployment and Assessment in The Field" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Aerial Robots for Persistent Monitoring and Target Detection: Deployment and Assessment in The Field</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=M0ukDXu6Mk0" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/M0ukDXu6Mk0/hqdefault.jpg" alt="Distributed Attack-Resilient Platooning Against False Data Injection" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Distributed Attack-Resilient Platooning Against False Data Injection</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=uVN8REBzhng" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/uVN8REBzhng/hqdefault.jpg" alt="Rule-Based Lloyd Algorithm for Multi-Robot Motion Planning and Control with Safety and Convergence Guarantees" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Rule-Based Lloyd Algorithm for Multi-Robot Motion Planning and Control with Safety and Convergence Guarantees</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=pMJR5q4jNSs" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/pMJR5q4jNSs/hqdefault.jpg" alt="Time-inverted Kuramoto model Meets Lissajous Curves: Multi-Robot Persistent monitoring and Target Detection" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Time-inverted Kuramoto model Meets Lissajous Curves: Multi-Robot Persistent monitoring and Target Detection</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=bpX4C0k5aZY" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/bpX4C0k5aZY/hqdefault.jpg" alt="Multi-Agent Navigation in Human-Shared Environments: a Safe and Socially-aware Approach" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Multi-Agent Navigation in Human-Shared Environments: a Safe and Socially-aware Approach</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=JsEI5KVG1qI" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/JsEI5KVG1qI/hqdefault.jpg" alt="Graph Connectivity Control of a Mobile Robot Network with Mixed Dynamic Multi-Tasks" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Graph Connectivity Control of a Mobile Robot Network with Mixed Dynamic Multi-Tasks</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=_ZpZAXrJ8HE" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/_ZpZAXrJ8HE/hqdefault.jpg" alt="Socially-Aware Reactive Obstacle Avoidance Strategy Based on Limit Cycle" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Socially-Aware Reactive Obstacle Avoidance Strategy Based on Limit Cycle</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=kl17vSAdG3g" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/kl17vSAdG3g/hqdefault.jpg" alt="Lloyd-based Approach for Robots Navigation in Human-shared environments" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Lloyd-based Approach for Robots Navigation in Human-shared environments</span></a>
+<a class="video-card" href="https://www.youtube.com/watch?v=AQxW9aP8ugo" target="_blank" rel="noopener"><span class="video-thumb"><img src="https://i.ytimg.com/vi/AQxW9aP8ugo/hqdefault.jpg" alt="Time-Inverted Kuramoto Dynamics for k-Clustered Circle Coverage" loading="lazy" /><span class="video-play"></span></span><span class="video-title">Time-Inverted Kuramoto Dynamics for k-Clustered Circle Coverage</span></a>
+</div>
+~~~

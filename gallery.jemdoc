@@ -1,6 +1,6 @@
 # jemdoc: menu{MENU}{gallery.html}
 =Photo gallery
-{{<link rel="icon" href="photos/favicon.ico" type="image/x-icon" />}}
+{{<link rel="icon" href="photos/favicon.png" type="image/png" /><link rel="alternate icon" href="photos/favicon.ico" type="image/x-icon" />}}
 
 
 ==== Hamburger dinner at IROS2026 (Pittsburgh, Pennsylvania, Sep. 2026)

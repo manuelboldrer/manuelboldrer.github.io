@@ -1,6 +1,6 @@
 # jemdoc: menu{MENU}{publications.html}
 =Publications
-{{<link rel="icon" href="photos/favicon.ico" type="image/x-icon" />}}
+{{<link rel="icon" href="photos/favicon.png" type="image/png" /><link rel="alternate icon" href="photos/favicon.ico" type="image/x-icon" />}}
 
 ~~~
 {Submitted Papers or in preparation}

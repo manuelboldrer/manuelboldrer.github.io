@@ -1,78 +1,83 @@
 # jemdoc: menu{MENU}{researchinterests.html}
 =Research Interests
-{{<link rel="icon" href="photos/favicon.ico" type="image/x-icon" />}}
+{{<link rel="icon" href="photos/favicon.png" type="image/png" /><link rel="alternate icon" href="photos/favicon.ico" type="image/x-icon" />}}
 
-
-=== Perception-Aware Communication-Free Multi-Robot Coordination in the Wild
 ~~~
-{}{img_left}{photos/forestfast.jpg}{alt text}{320}{180}
-Coordinating multiple robots safely in unknown, GNSS-denied environments
+{}{raw}
+<div class="research-grid">
+
+<div class="research-card">
+<img src="photos/forestfast.jpg" alt="Multi-robot coordination in the wild" />
+<div class="research-body">
+<h3>Perception-Aware Communication-Free Multi-Robot Coordination in the Wild</h3>
+<p>Coordinating multiple robots safely in unknown, GNSS-denied environments
 remains an open challenge. This problem is especially relevant for high-impact
 applications such as forest inventory, underground mine exploration, disaster
 response in collapsed structures, and large-scale environmental monitoring in
-remote or hazardous areas.
-~~~
+remote or hazardous areas.</p>
+</div>
+</div>
 
-
-=== Distributed control algorithms for robotic systems
-~~~
-{}{img_left}{photos/pics1.jpg}{alt text}{320}{180}
-The challenge of distributed control is about designing 
-local control laws such that a desired collective behavior 
+<div class="research-card">
+<img src="photos/pics1.jpg" alt="Distributed control" />
+<div class="research-body">
+<h3>Distributed control algorithms for robotic systems</h3>
+<p>The challenge of distributed control is about designing
+local control laws such that a desired collective behavior
 emerges from the local interactions between neighboring agents. The
 complexity of distributed control design is compensated by its
 undisputed benefits in terms of communication, sensing and
-computing power requirements, of flexibility and of robustness. 
+computing power requirements, of flexibility and of robustness.
 Relevant problems that can be addressed using distributed
-control in robotic applications are the following:
-- Static coverage;
-- Dynamic coverage\/exploration\/patrolling\/target detection;
-- Navigation (flocking, formation);
-- Rendezvous;
-- Connectivity maintenance;
-- Topology control;
- 
-~~~
+control in robotic applications are the following:</p>
+<ul>
+<li>Static coverage;</li>
+<li>Dynamic coverage/exploration/patrolling/target detection;</li>
+<li>Navigation (flocking, formation);</li>
+<li>Rendezvous;</li>
+<li>Connectivity maintenance;</li>
+<li>Topology control.</li>
+</ul>
+</div>
+</div>
 
-# [https://manuelboldrer.github.io/publications.html Related Publications: \[J2\]\[J4\]\[J5\]\[C1\].]
-
-=== Multi-Robot navigation in Complex Environments
-~~~
-{}{img_left}{photos/ma.png}{alt text}{320}{180}
-The ability to navigate their way through unknown/partially known
+<div class="research-card">
+<img src="photos/ma.png" alt="Multi-robot navigation" />
+<div class="research-body">
+<h3>Multi-Robot navigation in Complex Environments</h3>
+<p>The ability to navigate their way through unknown/partially known
 environments in complete autonomy is a key functionality
 for mobile robots. However, the ambitious requirements of
 a new generation of robotic applications set a high bar for
 the development of navigation algorithms. Specifically, we can
-identify five classes of requirements:
-- Robustness and safety in navigation;
-- Socially-aware motion planning (in the presence of humans);
-- Effective Multi-robot coordination;
-- Management of highly dynamical environments;
-- Computation efficiency; \n
+identify five classes of requirements:</p>
+<ul>
+<li>Robustness and safety in navigation;</li>
+<li>Socially-aware motion planning (in the presence of humans);</li>
+<li>Effective Multi-robot coordination;</li>
+<li>Management of highly dynamical environments;</li>
+<li>Computation efficiency.</li>
+</ul>
+</div>
+</div>
 
-~~~
-
-# [https://manuelboldrer.github.io/publications.html Related Publications: \[J1\],\[J3\]\[C2\],\[C3\],\[C4\],\[C5\].]
-
-
-=== Resilient multi-robot control
-~~~
-{}{img_left}{photos/jet_pic_intro.png}{alt text}{335}{110}
-A resilient multi-robot system refers to a group of 
+<div class="research-card">
+<img src="photos/jet_pic_intro.png" alt="Resilient multi-robot control" />
+<div class="research-body">
+<h3>Resilient multi-robot control</h3>
+<p>A resilient multi-robot system refers to a group of
 robots that are designed to continue functioning even
-when one or more robots fail or are compromised. 
-In other words, the system has to manage failures, 
+when one or more robots fail or are compromised.
+In other words, the system has to manage failures,
 disruptions, and other unexpected events.
-Resilience is critical in multi-robot systems because 
+Resilience is critical in multi-robot systems because
 robots may encounter various challenges, such as hardware
- or software failures, communication disruptions or malicious attacks. 
+or software failures, communication disruptions or malicious attacks.
 These challenges can cause the robots to stop
- working or malfunction, which can affect the 
-entire system's performance, reliability and even safety.
+working or malfunction, which can affect the
+entire system's performance, reliability and even safety.</p>
+</div>
+</div>
+
+</div>
 ~~~
-
-# [https://manuelboldrer.github.io/publications.html Related Publications: \[J6\],\[C6\],[C7\].]
-
-
-
